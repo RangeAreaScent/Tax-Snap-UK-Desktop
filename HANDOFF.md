@@ -4,12 +4,12 @@
 - **App:** Tax Snap (UK) Desktop
 - **Platform:** macOS + Windows (Tauri 2)
 - **Stage:** 1 — functional MVP built 2026-06-05
-- **Repo:** local `/Users/ryan/Projects/Tax-Snap-UK_Mac_Win_app/`
+- **Repo:** [RangeAreaScent/Tax-Snap-UK-Desktop](https://github.com/RangeAreaScent/Tax-Snap-UK-Desktop) (public, source-available — see `LICENSE.md`)
 - **Bundle id:** `com.ryan.taxsnapuk.mac`
 - **Display name:** Tax Snap (UK)
 - **Stack:** Tauri 2 + Rust + React + TypeScript + Vite
 - **SQLite:** `src-tauri/resources/taxsnapuk.sqlite` (40.58 MB — same as iOS)
-- **Last updated:** 2026-06-16 (§5 데이터 출처 + 재빌드 절차 명시)
+- **Last updated:** 2026-06-23 (GitHub repo public push 완료 + PRIVACY/LICENSE 추가)
 <!-- snap-series:manager-block:end -->
 
 ---
@@ -218,9 +218,12 @@ cp data_build/taxsnapuk.sqlite \
 
 ## 6. 남은 작업
 
-- [ ] 앱 아이콘 교체 (현재 AU 아이콘 그대로 — TAX/SNAP terracotta UK 버전 필요)
+- [x] 앱 아이콘 교체 (TAX (UK) snap! 네이비/앰버 — 2026-06 완료)
+- [x] GitHub repo [RangeAreaScent/Tax-Snap-UK-Desktop](https://github.com/RangeAreaScent/Tax-Snap-UK-Desktop) public + 첫 push (2026-06-23)
+- [x] PRIVACY.md + LICENSE.md (source-available, 상용) 작성
 - [ ] Lemon Squeezy 제품 등록 (~2026-06-30)
-- [ ] GitHub repo `RangeAreaScent/Tax-Snap-UK-Desktop` 생성 + 첫 push
+- [ ] macOS `.dmg` 로컬 빌드 + Apple 코드 서명/공증 → GitHub Release v1.0.0 업로드
+- [ ] Windows `.msi` — `git tag v1.0.0 && git push --tags` 시 `.github/workflows/build.yml` 자동 빌드
 - [ ] SQLite DB 업데이트 시 `cp data_pipeline/data_build/taxsnapuk.sqlite src-tauri/resources/taxsnapuk.sqlite`
 
 ---
